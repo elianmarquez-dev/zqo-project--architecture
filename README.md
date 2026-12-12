@@ -2,6 +2,9 @@
 
 **English** · [Español](#español)
 
+> **In production:** This platform is used by Wilkins Jewelry, a jewelry store
+> in Paterson, New Jersey.
+
 A jewelry retail platform that brings together a public storefront and an
 internal operations panel. This repository is a **project showcase**: the
 application source code, infrastructure configuration, and private business
@@ -106,6 +109,9 @@ payments, calculate taxes, or issue electronic tax invoices.
 # Español
 
 [English](#wilkins-jewelry--project-architecture) · **Español**
+
+> **En producción:** Esta plataforma es utilizada por Wilkins Jewelry, una
+> joyería de Paterson, Nueva Jersey.
 
 Plataforma para una joyería que reúne un escaparate público y un panel interno
 de operaciones. Este repositorio es una **presentación del proyecto**: no
