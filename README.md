@@ -18,8 +18,9 @@ retail business.
 
 ## Screenshots
 
-Public storefront captured in December 2026. Images show the website, not the
-private staff panel.
+The storefront was captured in December 2026. The staff panel screenshots come
+from an isolated local demonstration with a sample product; they do not contain
+production or customer data.
 
 **Desktop**
 
@@ -28,6 +29,14 @@ private staff panel.
 **Mobile**
 
 <img src="screenshots/storefront-mobile.png" alt="Wilkins Jewelry storefront on mobile" width="360">
+
+**Staff dashboard — local demo**
+
+![Staff dashboard with demonstration data](screenshots/dashboard-demo.png)
+
+**Inventory — local demo**
+
+![Inventory panel with a sample product](screenshots/inventory-demo.png)
 
 ## Architecture
 
@@ -115,7 +124,9 @@ necesidades de un comercio minorista.
 ## Capturas
 
 Las [capturas anteriores](#screenshots) muestran la tienda pública en
-escritorio y móvil, tomadas en diciembre de 2026. No muestran el panel privado.
+escritorio y móvil, tomadas en diciembre de 2026. Las imágenes del panel
+provienen de una demostración local aislada con un producto de muestra; no
+contienen datos de producción ni de clientes.
 
 ## Arquitectura
 
