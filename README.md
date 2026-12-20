@@ -14,16 +14,17 @@ data are not included.
 
 ## Overview
 
-Wilkins Jewelry combines a product catalog and social-order handoff with tools
+Wilkins Jewelry combines a product catalog and direct social messaging with tools
 for managing inventory, sales, cash register sessions, and customer operations.
 The storefront and staff panel share a backend and are designed for a small
 retail business.
 
 ## Screenshots
 
-The storefront was captured in December 2026. The staff panel screenshots come
-from an isolated local demonstration with a sample product; they do not contain
-production or customer data.
+The storefront screenshots show the latest local design, which may differ from
+the live site. All screenshots were captured in December 2026 using an isolated
+demonstration with a sample product; they contain no production or customer
+data.
 
 **Desktop**
 
@@ -36,6 +37,10 @@ production or customer data.
 **Staff dashboard — local demo**
 
 ![Staff dashboard with demonstration data](screenshots/dashboard-demo.png)
+
+**Sales and billing — local demo**
+
+![Sales and billing panel with demonstration data](screenshots/billing-demo.png)
 
 **Inventory — local demo**
 
@@ -80,11 +85,11 @@ infrastructure, and CloudWatch supports operational monitoring.
 
 ## Capabilities
 
-- **Storefront:** responsive product catalog, product images, and social-order
-  handoff to WhatsApp or Instagram.
+- **Storefront:** responsive product catalog, product images, and direct
+  inquiries through WhatsApp or Instagram without creating system orders.
 - **Inventory:** products, variants, stock movements, and catalog publication.
-- **Sales and invoices:** in-person sales and confirmed social orders generate
-  invoices and update stock transactionally.
+- **Sales and invoices:** recorded sales generate invoices and update stock
+  transactionally.
 - **Cash register:** opening and closing sessions, cash movements, and
   printable closing reports.
 - **Customer operations:** gold purchases, payment tracking, and repair
@@ -122,17 +127,17 @@ negocio.
 
 ## Descripción general
 
-Wilkins Jewelry combina un catálogo de productos y pedidos sociales con
+Wilkins Jewelry combina un catálogo de productos y consultas directas por redes con
 herramientas para gestionar inventario, ventas, turnos de caja y operaciones con
 clientes. La tienda y el panel del personal comparten una API diseñada para las
 necesidades de un comercio minorista.
 
 ## Capturas
 
-Las [capturas anteriores](#screenshots) muestran la tienda pública en
-escritorio y móvil, tomadas en diciembre de 2026. Las imágenes del panel
-provienen de una demostración local aislada con un producto de muestra; no
-contienen datos de producción ni de clientes.
+Las [capturas anteriores](#screenshots) muestran el diseño local más reciente,
+que puede diferir del sitio publicado. Se tomaron en diciembre de 2026 en una
+demostración aislada con un producto de muestra; no contienen datos de
+producción ni de clientes.
 
 ## Arquitectura
 
@@ -156,12 +161,12 @@ administra la infraestructura y CloudWatch facilita su supervisión.
 
 ## Funcionalidades
 
-- **Tienda:** catálogo adaptable, imágenes de productos y envío de pedidos
-  sociales por WhatsApp o Instagram.
+- **Tienda:** catálogo adaptable, imágenes de productos y consultas directas
+  por WhatsApp o Instagram sin crear pedidos en el sistema.
 - **Inventario:** productos, variantes, movimientos de existencias y
   publicación del catálogo.
-- **Ventas y facturas:** las ventas presenciales y los pedidos sociales
-  confirmados generan facturas y actualizan las existencias en una transacción.
+- **Ventas y facturas:** las ventas registradas generan facturas y actualizan
+  las existencias en una transacción.
 - **Caja:** apertura y cierre de turnos, movimientos de efectivo y comprobantes
   de cierre imprimibles.
 - **Operaciones con clientes:** compras de oro, seguimiento de pagos y
